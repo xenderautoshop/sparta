@@ -1,0 +1,9 @@
+{
+  "name": "sparta-skate-app",
+  "version": "1.0.0",
+  "description": "Athlete Report Card - Sparta Skate Probolinggo (Node.js + PostgreSQL)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dbcheck": "node server.js --check" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "pg": "^8.11.3" }
+}
